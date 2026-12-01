@@ -65,14 +65,15 @@ const MAX_BYE_SWING = 179
 export type ClinchCondition = { week: number; winner: string; loser: string }
 export type ClinchPath = ClinchCondition[]
 /**
- * "second-seed" / "third-seed" mean finishing no worse than #2 / #3. They're
- * only tracked for teams that have already locked up a playoff berth.
+ * "second-seed" / "third-seed" mean finishing exactly #2 / #3: locked into
+ * the top 2 (or 3) and with no way left to finish higher. They're only
+ * tracked for teams that have already locked up a playoff berth.
  */
 export type ClinchGoal = "top-seed" | "second-seed" | "third-seed" | "berth" | "elimination"
 
 export type ClinchStatus =
   | { kind: "top-seed"; team: Team }
-  /** Locked into a top-`seed` finish (2 or 3), but not the #1 seed. */
+  /** Locked into exactly the #`seed` finish in the division. */
   | { kind: "seed-clinched"; team: Team; seed: 2 | 3 }
   | { kind: "clinched"; team: Team }
   | { kind: "eliminated"; team: Team }
@@ -363,11 +364,11 @@ function analyzeDivision(teams: Team[], division: Division, week: number): Clinc
     }
 
     const berth = check(state, t, PLAYOFF_SPOTS_PER_DIVISION, "clinch", none)
-    // For a team already in, report the best seed it has locked up so far.
-    const topTwo = berth && check(state, t, 2, "clinch", none)
-    const topThree = topTwo || (berth && check(state, t, 3, "clinch", none))
-    if (topTwo) statuses.push({ kind: "seed-clinched", team, seed: 2 })
-    else if (topThree) statuses.push({ kind: "seed-clinched", team, seed: 3 })
+    // Exactly seed k: guaranteed a top-k finish and can't finish in the top k-1.
+    const exactSeed = (k: number, a: Map<OpenGame, string>) =>
+      check(state, t, k, "clinch", a) && !check(state, t, k - 1, "alive", a)
+    const lockedSeed = berth ? ([2, 3] as const).find((k) => exactSeed(k, none)) : undefined
+    if (lockedSeed) statuses.push({ kind: "seed-clinched", team, seed: lockedSeed })
     else if (berth) statuses.push({ kind: "clinched", team })
 
     if (!check(state, t, PLAYOFF_SPOTS_PER_DIVISION, "alive", none)) {
@@ -379,12 +380,11 @@ function analyzeDivision(teams: Team[], division: Division, week: number): Clinc
     if (check(state, t, 1, "alive", none)) {
       scenario(team, "top-seed", (a) => check(state, t, 1, "clinch", a))
     }
-    // Once a berth is locked, the next questions are the #2 and #3 seeds.
-    if (berth && !topTwo && check(state, t, 2, "alive", none)) {
-      scenario(team, "second-seed", (a) => check(state, t, 2, "clinch", a))
-    }
-    if (berth && !topThree && check(state, t, 3, "alive", none)) {
-      scenario(team, "third-seed", (a) => check(state, t, 3, "clinch", a))
+    // Once a berth is locked (and the seed isn't settled), the next questions
+    // are whether this week's results nail the team to exactly #2 or #3.
+    if (berth && !lockedSeed) {
+      if (check(state, t, 2, "alive", none)) scenario(team, "second-seed", (a) => exactSeed(2, a))
+      if (check(state, t, 3, "alive", none)) scenario(team, "third-seed", (a) => exactSeed(3, a))
     }
     if (!berth) {
       scenario(team, "berth", (a) => check(state, t, PLAYOFF_SPOTS_PER_DIVISION, "clinch", a))
@@ -455,7 +455,7 @@ export function describeClinchStatus(status: ClinchStatus, teams: Team[]): strin
     case "top-seed":
       return `${team.name} have clinched the #1 seed in the ${team.division}.`
     case "seed-clinched":
-      return `${team.name} have clinched at least the #${status.seed} seed in the ${team.division}.`
+      return `${team.name} have clinched the #${status.seed} seed in the ${team.division}.`
     case "clinched":
       return `${team.name} have clinched a playoff berth.`
     case "eliminated":
@@ -479,8 +479,8 @@ export function describeClinchStatus(status: ClinchStatus, teams: Team[]): strin
       const verb = {
         elimination: "are eliminated",
         "top-seed": `clinch the #1 seed in the ${team.division}`,
-        "second-seed": `clinch at least the #2 seed in the ${team.division}`,
-        "third-seed": `clinch at least the #3 seed in the ${team.division}`,
+        "second-seed": `clinch the #2 seed in the ${team.division}`,
+        "third-seed": `clinch the #3 seed in the ${team.division}`,
         berth: "clinch a playoff berth",
       }[status.goal]
       const tail = status.morePaths ? ", or other combinations" : ""
