@@ -64,10 +64,16 @@ const MAX_BYE_SWING = 179
 
 export type ClinchCondition = { week: number; winner: string; loser: string }
 export type ClinchPath = ClinchCondition[]
-export type ClinchGoal = "top-seed" | "berth" | "elimination"
+/**
+ * "second-seed" / "third-seed" mean finishing no worse than #2 / #3. They're
+ * only tracked for teams that have already locked up a playoff berth.
+ */
+export type ClinchGoal = "top-seed" | "second-seed" | "third-seed" | "berth" | "elimination"
 
 export type ClinchStatus =
   | { kind: "top-seed"; team: Team }
+  /** Locked into a top-`seed` finish (2 or 3), but not the #1 seed. */
+  | { kind: "seed-clinched"; team: Team; seed: 2 | 3 }
   | { kind: "clinched"; team: Team }
   | { kind: "eliminated"; team: Team }
   | { kind: "scenario"; team: Team; goal: ClinchGoal; paths: ClinchPath[]; morePaths: boolean }
@@ -357,7 +363,12 @@ function analyzeDivision(teams: Team[], division: Division, week: number): Clinc
     }
 
     const berth = check(state, t, PLAYOFF_SPOTS_PER_DIVISION, "clinch", none)
-    if (berth) statuses.push({ kind: "clinched", team })
+    // For a team already in, report the best seed it has locked up so far.
+    const topTwo = berth && check(state, t, 2, "clinch", none)
+    const topThree = topTwo || (berth && check(state, t, 3, "clinch", none))
+    if (topTwo) statuses.push({ kind: "seed-clinched", team, seed: 2 })
+    else if (topThree) statuses.push({ kind: "seed-clinched", team, seed: 3 })
+    else if (berth) statuses.push({ kind: "clinched", team })
 
     if (!check(state, t, PLAYOFF_SPOTS_PER_DIVISION, "alive", none)) {
       statuses.push({ kind: "eliminated", team })
@@ -367,6 +378,13 @@ function analyzeDivision(teams: Team[], division: Division, week: number): Clinc
     // The top seed is only worth a scenario line once it's actually in reach.
     if (check(state, t, 1, "alive", none)) {
       scenario(team, "top-seed", (a) => check(state, t, 1, "clinch", a))
+    }
+    // Once a berth is locked, the next questions are the #2 and #3 seeds.
+    if (berth && !topTwo && check(state, t, 2, "alive", none)) {
+      scenario(team, "second-seed", (a) => check(state, t, 2, "clinch", a))
+    }
+    if (berth && !topThree && check(state, t, 3, "alive", none)) {
+      scenario(team, "third-seed", (a) => check(state, t, 3, "clinch", a))
     }
     if (!berth) {
       scenario(team, "berth", (a) => check(state, t, PLAYOFF_SPOTS_PER_DIVISION, "clinch", a))
@@ -378,8 +396,10 @@ function analyzeDivision(teams: Team[], division: Division, week: number): Clinc
 }
 
 function statusRank(status: ClinchStatus): number {
-  if (status.kind === "scenario") return { "top-seed": 2, berth: 3, elimination: 4 }[status.goal]
-  return { "top-seed": 0, clinched: 1, eliminated: 5 }[status.kind]
+  if (status.kind === "scenario")
+    return { "top-seed": 3, "second-seed": 4, "third-seed": 5, berth: 6, elimination: 7 }[status.goal]
+  if (status.kind === "seed-clinched") return status.seed === 2 ? 1 : 1.5
+  return { "top-seed": 0, clinched: 2, eliminated: 8 }[status.kind]
 }
 
 /**
@@ -434,6 +454,8 @@ export function describeClinchStatus(status: ClinchStatus, teams: Team[]): strin
   switch (status.kind) {
     case "top-seed":
       return `${team.name} have clinched the #1 seed in the ${team.division}.`
+    case "seed-clinched":
+      return `${team.name} have clinched at least the #${status.seed} seed in the ${team.division}.`
     case "clinched":
       return `${team.name} have clinched a playoff berth.`
     case "eliminated":
@@ -450,13 +472,17 @@ export function describeClinchStatus(status: ClinchStatus, teams: Team[]): strin
         return loserInDivision ? `${nameOf(c.loser)} loss` : `${nameOf(c.winner)} win`
       }
       const own = (c: ClinchCondition) => (c.winner === team.slug || c.loser === team.slug ? 0 : 1)
-      const paths = status.paths.map((p) => joinPlus([...p].sort((x, y) => own(x) - own(y)).map(phrase)))
-      const verb =
-        status.goal === "elimination"
-          ? "are eliminated"
-          : status.goal === "top-seed"
-            ? `clinch the #1 seed in the ${team.division}`
-            : "clinch a playoff berth"
+      // Shorter paths first; at equal length, the ones the team controls itself.
+      const others = (p: ClinchPath) => p.reduce((s, c) => s + own(c), 0)
+      const ordered = [...status.paths].sort((x, y) => x.length - y.length || others(x) - others(y))
+      const paths = ordered.map((p) => joinPlus([...p].sort((x, y) => own(x) - own(y)).map(phrase)))
+      const verb = {
+        elimination: "are eliminated",
+        "top-seed": `clinch the #1 seed in the ${team.division}`,
+        "second-seed": `clinch at least the #2 seed in the ${team.division}`,
+        "third-seed": `clinch at least the #3 seed in the ${team.division}`,
+        berth: "clinch a playoff berth",
+      }[status.goal]
       const tail = status.morePaths ? ", or other combinations" : ""
       return `${team.name} ${verb} with ${paths.join(", or ")}${tail} this week.`
     }
@@ -464,5 +490,5 @@ export function describeClinchStatus(status: ClinchStatus, teams: Team[]): strin
 }
 
 export function isSecured(status: ClinchStatus): boolean {
-  return status.kind === "top-seed" || status.kind === "clinched"
+  return status.kind === "top-seed" || status.kind === "seed-clinched" || status.kind === "clinched"
 }
