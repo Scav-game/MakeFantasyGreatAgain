@@ -11,6 +11,7 @@ const NAV_LINKS = [
   { label: "Clinch Scenarios", href: "#clinch", kind: "anchor" as const },
   { label: "Championship Odds", href: "#odds", kind: "anchor" as const },
   { label: "Record Comparison", href: "#comparison", kind: "anchor" as const },
+  { label: "Pro Bowl", href: "/pro-bowl", kind: "page" as const },
   { label: "History", href: "/history", kind: "page" as const },
 ]
 
