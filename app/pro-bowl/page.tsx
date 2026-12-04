@@ -61,12 +61,6 @@ function RosterColumn({ side }: { side: ProBowlSide }) {
             Coach: <span className="font-semibold text-white">{side.coach.name}</span>
             <span className="text-white/70"> - {side.coach.team}</span>
           </span>
-          <span
-            className="rounded-full px-2.5 py-0.5 font-display text-[10px] font-bold uppercase tracking-widest"
-            style={{ backgroundColor: GOLD, color: "#0A0A0A" }}
-          >
-            Most Improved {side.label}
-          </span>
         </div>
       </div>
 
