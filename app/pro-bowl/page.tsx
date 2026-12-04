@@ -8,6 +8,8 @@ import {
   WEST,
   FINAL_SCORE,
   POSITIONS,
+  fullyRevealed,
+  isRevealed,
   SCOREBOARD_URL,
   STARTERS,
   teamCounts,
@@ -80,15 +82,22 @@ function RosterColumn({ side }: { side: ProBowlSide }) {
                 <span className="text-xs text-white/40">Starts {STARTERS[pos]}</span>
               </div>
               <ul className="space-y-1.5">
-                {players.map((p) => (
-                  <li key={p.name} className="flex items-center justify-between gap-3 text-sm">
-                    <span className="flex items-center gap-2 font-medium text-white">
-                      <span className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ backgroundColor: side.accent }} />
-                      {p.name}
-                    </span>
-                    <span className="text-right text-xs text-white/50">{p.team}</span>
-                  </li>
-                ))}
+                {players.map((p, i) =>
+                  isRevealed(pos) ? (
+                    <li key={p.name} className="flex items-center justify-between gap-3 text-sm">
+                      <span className="flex items-center gap-2 font-medium text-white">
+                        <span className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ backgroundColor: side.accent }} />
+                        {p.name}
+                      </span>
+                      <span className="text-right text-xs text-white/50">{p.team}</span>
+                    </li>
+                  ) : (
+                    <li key={`tba-${i}`} className="flex items-center gap-2 text-sm font-medium tracking-widest text-white/35">
+                      <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-white/20" />
+                      TBA
+                    </li>
+                  ),
+                )}
               </ul>
             </div>
           )
@@ -206,13 +215,16 @@ export default function ProBowlPage() {
           <RosterColumn side={WEST} />
         </section>
 
-        <section className="mb-16">
-          <SectionHeading title="Team Representation" />
-          <div className="grid gap-6 md:grid-cols-2">
-            <RepresentationCard side={EAST} />
-            <RepresentationCard side={WEST} />
-          </div>
-        </section>
+        {/* Hidden until every position is revealed - the counts would give away the TBA picks. */}
+        {fullyRevealed() && (
+          <section className="mb-16">
+            <SectionHeading title="Team Representation" />
+            <div className="grid gap-6 md:grid-cols-2">
+              <RepresentationCard side={EAST} />
+              <RepresentationCard side={WEST} />
+            </div>
+          </section>
+        )}
 
         <section className="mb-16">
           <SectionHeading title="Coach Vote Results" />

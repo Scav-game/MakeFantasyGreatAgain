@@ -10,7 +10,12 @@ export const FINAL_SCORE: { east: number; west: number } | null = null
 export const POSITIONS = ["QB", "RB", "WR", "TE", "D/ST", "K"] as const
 export type Position = (typeof POSITIONS)[number]
 
-export const STARTERS: Record<Position, number> = { QB: 2, RB: 2, WR: 2, TE: 2, "D/ST": 1, K: 1 }
+/** Positions whose players are announced. Everything else shows as TBA. Add positions here to reveal them. */
+export const REVEALED: Position[] = ["TE", "D/ST", "K"]
+export const isRevealed = (pos: Position) => REVEALED.includes(pos)
+export const fullyRevealed = () => POSITIONS.every(isRevealed)
+
+export const STARTERS:Record<Position, number> = { QB: 2, RB: 2, WR: 2, TE: 2, "D/ST": 1, K: 1 }
 
 export type ProBowlPlayer = { pos: Position; name: string; team: string }
 
