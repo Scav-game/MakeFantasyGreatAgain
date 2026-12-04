@@ -11,7 +11,7 @@ export const POSITIONS = ["QB", "RB", "WR", "TE", "D/ST", "K"] as const
 export type Position = (typeof POSITIONS)[number]
 
 /** Positions whose players are announced. Everything else shows as TBA. Add positions here to reveal them. */
-export const REVEALED: Position[] = ["RB", "TE", "D/ST", "K"]
+export const REVEALED: Position[] = ["QB", "RB", "WR", "TE", "D/ST", "K"]
 export const isRevealed = (pos: Position) => REVEALED.includes(pos)
 export const fullyRevealed = () => POSITIONS.every(isRevealed)
 
