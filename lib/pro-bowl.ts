@@ -17,7 +17,8 @@ export const fullyRevealed = () => POSITIONS.every(isRevealed)
 
 export const STARTERS:Record<Position, number> = { QB: 2, RB: 2, WR: 2, TE: 2, "D/ST": 1, K: 1 }
 
-export type ProBowlPlayer = { pos: Position; name: string; team: string }
+/** Add `starter: true` to a player once their coach confirms they start - their name turns gold. */
+export type ProBowlPlayer = { pos: Position; name: string; team: string; starter?: boolean }
 
 export type VoteRow = { name: string; first: number; second: number; third: number; coach?: boolean }
 

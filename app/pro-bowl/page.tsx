@@ -79,7 +79,10 @@ function RosterColumn({ side }: { side: ProBowlSide }) {
                 {players.map((p, i) =>
                   isRevealed(pos) ? (
                     <li key={p.name} className="flex items-center justify-between gap-3 text-sm">
-                      <span className="flex items-center gap-2 font-medium text-white">
+                      <span
+                        className={`flex items-center gap-2 ${p.starter ? "font-bold" : "font-medium"}`}
+                        style={{ color: p.starter ? GOLD : "#fff" }}
+                      >
                         <span className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ backgroundColor: side.accent }} />
                         {p.name}
                       </span>
@@ -201,6 +204,10 @@ export default function ProBowlPage() {
           <p className="mt-4 text-sm text-white/50">
             Each side starts 2 QB, 2 RB, 2 WR, 2 TE, 1 D/ST and 1 K. The coach picks the starters from the full
             roster.
+          </p>
+          <p className="mt-2 text-sm text-white/50">
+            Starters are shown in <span className="font-bold text-gold">gold</span> and will be added as coaches set
+            their lineups.
           </p>
         </section>
 
