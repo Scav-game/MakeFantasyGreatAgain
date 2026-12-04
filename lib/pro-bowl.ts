@@ -2,7 +2,7 @@
 // The game itself is scored on a separate ESPN league - set SCOREBOARD_URL
 // once it exists, and fill in FINAL_SCORE after the game.
 
-export const SCOREBOARD_URL = "#" // TODO: replace with the ESPN Pro Bowl league URL
+export const SCOREBOARD_URL = "https://fantasy.espn.com/football/team?leagueId=1408676568&teamId=1&seasonId=2026"
 
 /** Set after the game, e.g. { east: 142.36, west: 128.9 }. Leave null until then. */
 export const FINAL_SCORE: { east: number; west: number } | null = null
