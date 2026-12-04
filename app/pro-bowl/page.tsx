@@ -192,6 +192,7 @@ export default function ProBowlPage() {
             <span style={{ color: WEST.accent }}>West</span>
           </h1>
           <p className="mt-4 font-display text-lg uppercase tracking-[0.3em] text-white/60">All-Star Showdown</p>
+          {SCOREBOARD_URL && (
           <a
             href={SCOREBOARD_URL}
             target="_blank"
@@ -201,6 +202,7 @@ export default function ProBowlPage() {
           >
             Watch Live Scoreboard
           </a>
+          )}
           <p className="mt-4 text-sm text-white/50">
             Each side starts 2 QB, 2 RB, 2 WR, 2 TE, 1 D/ST and 1 K. The coach picks the starters from the full
             roster.

@@ -2,7 +2,7 @@
 // The game itself is scored on a separate ESPN league - set SCOREBOARD_URL
 // once it exists, and fill in FINAL_SCORE after the game.
 
-export const SCOREBOARD_URL = "https://fantasy.espn.com/football/team?leagueId=1408676568&teamId=1&seasonId=2026"
+export const SCOREBOARD_URL = "" // ESPN Pro Bowl league link - leave empty to hide the Watch Live button
 
 /** Set after the game, e.g. { east: 142.36, west: 128.9 }. Leave null until then. */
 export const FINAL_SCORE: { east: number; west: number } | null = null
@@ -11,7 +11,7 @@ export const POSITIONS = ["QB", "RB", "WR", "TE", "D/ST", "K"] as const
 export type Position = (typeof POSITIONS)[number]
 
 /** Positions whose players are announced. Everything else shows as TBA. Add positions here to reveal them. */
-export const REVEALED: Position[] = ["TE", "D/ST", "K"]
+export const REVEALED: Position[] = ["RB", "TE", "D/ST", "K"]
 export const isRevealed = (pos: Position) => REVEALED.includes(pos)
 export const fullyRevealed = () => POSITIONS.every(isRevealed)
 
