@@ -34,7 +34,7 @@ beer,WR,Quentin Johnston,LAC,56.5
 beer,WR,Travis Hunter,JAX,43.2
 beer,TE,Dallas Goedert,PHI,80.7
 beer,TE,Harold Fannin Jr.,CLE,140.4
-beer,D/ST,Seahawks D/ST,SEA,98
+beer,D/ST,Seahawks D/ST,SEA,105
 beer,K,Eddy Pineiro,SF,78
 beer,K,Matt Gay,LV,115
 chicago-zestiest,QB,Fernando Mendoza,LV,50.98
@@ -63,7 +63,7 @@ doobs-agency,RB,Ashton Jeanty,LV,191.4
 doobs-agency,RB,Bucky Irving,TB,228.6
 doobs-agency,RB,Kenneth Walker III,KC,215.4
 doobs-agency,WR,Christian Watson,GB,220.4
-doobs-agency,WR,Cooper Kupp,SEA,82
+doobs-agency,WR,Cooper Kupp,SEA,84.2
 doobs-agency,WR,DJ Moore,BUF,113
 doobs-agency,WR,Marvin Harrison Jr.,HOU,62.6
 doobs-agency,WR,Michael Pittman Jr.,PIT,22.5
@@ -83,11 +83,11 @@ englewood-ninjas,RB,Jonathan Taylor,IND,205.5
 englewood-ninjas,RB,Rico Dowdle,PIT,64.1
 englewood-ninjas,RB,Tony Pollard,TEN,177.3
 englewood-ninjas,WR,Chris Godwin Jr.,TB,76.5
-englewood-ninjas,WR,Jaxon Smith-Njigba,SEA,291.76
+englewood-ninjas,WR,Jaxon Smith-Njigba,SEA,295.16
 englewood-ninjas,WR,Jaylen Waddle,DEN,112
 englewood-ninjas,WR,Keon Coleman,BUF,77.2
-englewood-ninjas,WR,Rashid Shaheed,SEA,46.9
-englewood-ninjas,TE,AJ Barner,SEA,73.3
+englewood-ninjas,WR,Rashid Shaheed,SEA,48.2
+englewood-ninjas,TE,AJ Barner,SEA,89.9
 englewood-ninjas,TE,Brock Bowers,LV,149.8
 englewood-ninjas,TE,Michael Mayer,LV,105.3
 englewood-ninjas,D/ST,49ers D/ST,SF,104
@@ -99,12 +99,10 @@ fort-bragg,QB,Patrick Mahomes,KC,222.72
 fort-bragg,RB,Ameer Abdullah,JAX,28.4
 fort-bragg,RB,Devin Singletary,NYG,55.8
 fort-bragg,RB,Dylan Sampson,CLE,55.3
-fort-bragg,RB,Emanuel Wilson,SEA,75.1
-fort-bragg,RB,Sean Tucker,TB,21.9
+fort-bragg,RB,Emanuel Wilson,SEA,86
 fort-bragg,RB,Will Shipley,PHI,28.4
-fort-bragg,RB,Zach Charbonnet,SEA,43.5
+fort-bragg,RB,Zach Charbonnet,SEA,61.4
 fort-bragg,WR,Andrei Iosivas,CIN,19.5
-fort-bragg,WR,Deebo Samuel Sr.,SF,110.9
 fort-bragg,WR,Denzel Boston,CLE,108.2
 fort-bragg,WR,Josh Cameron,JAX,70.7
 fort-bragg,WR,Keenan Allen,SF,125.2
@@ -113,7 +111,7 @@ fort-bragg,TE,Cade Otton,TB,66.7
 fort-bragg,TE,Greg Dulcich,MIA,78
 fort-bragg,D/ST,Bills D/ST,BUF,72
 fort-bragg,K,Tyler Bass,BUF,133
-fort-bragg,IR,Chimere Dike,TEN,51.7
+fort-bragg,IR,Deebo Samuel Sr.,SF,110.9
 fort-bragg,IR,Tyrone Tracy Jr.,NYG,31.9
 gc7de,QB,Cam Ward,TEN,192.4
 gc7de,QB,Joe Milton III,PHI,60.04
@@ -151,10 +149,10 @@ i-heart-gingers,TE,Sam LaPorta,DET,124.6
 i-heart-gingers,D/ST,Broncos D/ST,DEN,86
 i-heart-gingers,D/ST,Ravens D/ST,BAL,53
 i-heart-gingers,K,Cairo Santos,CHI,104
-i-heart-gingers,K,Jason Myers,SEA,84
+i-heart-gingers,K,Jason Myers,SEA,96
 i-heart-gingers,IR,Romeo Doubs,NE,62
-mount-olympus,QB,Dak Prescott,DAL,271.34
-mount-olympus,QB,Sam Darnold,SEA,108.76
+mount-olympus,QB,Dak Prescott,DAL,271.12
+mount-olympus,QB,Sam Darnold,SEA,113.64
 mount-olympus,RB,Breece Hall,NYJ,90.3
 mount-olympus,RB,Christian McCaffrey,SF,271.1
 mount-olympus,RB,Emmett Johnson,KC,145.8
@@ -195,14 +193,14 @@ pakistan-bombers,QB,Bryce Young,CAR,211
 pakistan-bombers,QB,Jayden Daniels,WSH,160.52
 pakistan-bombers,RB,Bijan Robinson,ATL,239.2
 pakistan-bombers,RB,Chuba Hubbard,CAR,264
-pakistan-bombers,RB,Javonte Williams,DAL,227.4
+pakistan-bombers,RB,Javonte Williams,DAL,232.3
 pakistan-bombers,RB,Mike Washington Jr.,LV,47.4
 pakistan-bombers,WR,Darnell Mooney,NYG,49.1
 pakistan-bombers,WR,Justin Jefferson,MIN,181.6
 pakistan-bombers,WR,Malik Nabers,NYG,172.1
 pakistan-bombers,WR,Pat Bryant,DEN,93.4
 pakistan-bombers,WR,Roman Wilson,PIT,60.9
-pakistan-bombers,WR,Ryan Flournoy,DAL,105
+pakistan-bombers,WR,Ryan Flournoy,DAL,112.3
 pakistan-bombers,WR,Tre' Harris,LAC,80.2
 pakistan-bombers,TE,Trey McBride,ARI,218.4
 pakistan-bombers,TE,Tyler Higbee,LAR,77.1
@@ -218,7 +216,7 @@ pluto-shraazinatorz,RB,Derrick Henry,BAL,189.98
 pluto-shraazinatorz,RB,Jaylen Warren,PIT,172.1
 pluto-shraazinatorz,RB,Justice Hill,BAL,102
 pluto-shraazinatorz,WR,Drake London,ATL,178.1
-pluto-shraazinatorz,WR,George Pickens,DAL,184.9
+pluto-shraazinatorz,WR,George Pickens,DAL,188.6
 pluto-shraazinatorz,WR,Nico Collins,HOU,151.5
 pluto-shraazinatorz,WR,Ted Hurst III,TB,69.7
 pluto-shraazinatorz,WR,Xavier Hutchinson,HOU,99.8
@@ -256,7 +254,7 @@ vancouver-panties,RB,Cam Skattebo,NYG,110.7
 vancouver-panties,RB,Corey Kiner,NE,38.9
 vancouver-panties,RB,Kenny Gainwell,TB,79.8
 vancouver-panties,RB,Lan Larison,NE,14
-vancouver-panties,WR,CeeDee Lamb,DAL,291.1
+vancouver-panties,WR,CeeDee Lamb,DAL,293.5
 vancouver-panties,WR,DK Metcalf,PIT,117
 vancouver-panties,WR,Jerry Jeudy,CLE,75.4
 vancouver-panties,WR,Parker Washington,JAX,156.1
