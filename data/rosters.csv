@@ -15,7 +15,7 @@ amon-ra-dawgin,WR,Tank Dell,HOU,53.7
 amon-ra-dawgin,TE,Dalton Kincaid,BUF,110.1
 amon-ra-dawgin,TE,Dawson Knox,BUF,36.7
 amon-ra-dawgin,TE,Evan Engram,DEN,59.4
-amon-ra-dawgin,D/ST,Dolphins D/ST,MIA,43
+amon-ra-dawgin,D/ST,Browns D/ST,CLE,77
 amon-ra-dawgin,K,Ryan Fitzgerald,CAR,95
 amon-ra-dawgin,IR,Alec Pierce,IND,12.2
 amon-ra-dawgin,IR,Jayden Reed,GB,6.4
@@ -51,7 +51,7 @@ chicago-zestiest,WR,Jordan Addison,MIN,60
 chicago-zestiest,WR,Jordyn Tyson,NO,38.6
 chicago-zestiest,WR,Mike Evans,SF,127.2
 chicago-zestiest,WR,Xavier Worthy,KC,87.1
-chicago-zestiest,TE,Chig Okonkwo,WSH,71.9
+chicago-zestiest,TE,Mark Andrews,BAL,82.3
 chicago-zestiest,D/ST,Steelers D/ST,PIT,107
 chicago-zestiest,K,Will Reichard,MIN,121
 chicago-zestiest,IR,Colston Loveland,CHI,94.7
@@ -61,12 +61,12 @@ doobs-agency,QB,Joe Burrow,CIN,281.58
 doobs-agency,RB,Alvin Kamara,NO,101.1
 doobs-agency,RB,Ashton Jeanty,LV,191.4
 doobs-agency,RB,Bucky Irving,TB,228.6
+doobs-agency,RB,Joe Mixon,FA,
 doobs-agency,RB,Kenneth Walker III,KC,215.4
 doobs-agency,WR,Christian Watson,GB,220.4
 doobs-agency,WR,Cooper Kupp,SEA,84.2
 doobs-agency,WR,DJ Moore,BUF,113
 doobs-agency,WR,Marvin Harrison Jr.,HOU,62.6
-doobs-agency,WR,Michael Pittman Jr.,PIT,22.5
 doobs-agency,WR,Tetairoa McMillan,CAR,186.2
 doobs-agency,TE,Darnell Washington,PIT,75.5
 doobs-agency,TE,Eli Raridon,NE,76.1
@@ -96,31 +96,33 @@ englewood-ninjas,K,Cameron Dicker,LAC,98
 englewood-ninjas,IR,Brian Robinson Jr.,ATL,53.1
 englewood-ninjas,IR,Tank Bigsby,PHI,17.1
 fort-bragg,QB,Patrick Mahomes,KC,222.72
-fort-bragg,RB,Ameer Abdullah,JAX,28.4
+fort-bragg,RB,Audric Estime,NO,37.4
 fort-bragg,RB,Devin Singletary,NYG,55.8
 fort-bragg,RB,Dylan Sampson,CLE,55.3
 fort-bragg,RB,Emanuel Wilson,SEA,86
 fort-bragg,RB,Will Shipley,PHI,28.4
 fort-bragg,RB,Zach Charbonnet,SEA,61.4
-fort-bragg,WR,Andrei Iosivas,CIN,19.5
+fort-bragg,WR,Darius Cooper,PHI,80.3
 fort-bragg,WR,Denzel Boston,CLE,108.2
-fort-bragg,WR,Josh Cameron,JAX,70.7
+fort-bragg,WR,Harrison Wallace III,ARI,38.9
 fort-bragg,WR,Keenan Allen,SF,125.2
 fort-bragg,WR,Malachi Fields,NYG,95.9
+fort-bragg,WR,Xavier Restrepo,TEN,21.2
 fort-bragg,TE,Cade Otton,TB,66.7
 fort-bragg,TE,Greg Dulcich,MIA,78
 fort-bragg,D/ST,Bills D/ST,BUF,72
+fort-bragg,D/ST,Raiders D/ST,LV,53
 fort-bragg,K,Tyler Bass,BUF,133
 fort-bragg,IR,Deebo Samuel Sr.,SF,110.9
 fort-bragg,IR,Tyrone Tracy Jr.,NYG,31.9
 gc7de,QB,Cam Ward,TEN,192.4
 gc7de,QB,Joe Milton III,PHI,60.04
 gc7de,QB,Justin Herbert,LAC,124.3
-gc7de,RB,David Montgomery,HOU,75.7
 gc7de,RB,Omarion Hampton,LAC,120.8
 gc7de,RB,Quinshon Judkins,CLE,127.2
 gc7de,RB,Tyler Allgeier,ARI,132.8
 gc7de,RB,Woody Marks,HOU,95.1
+gc7de,WR,Antonio Williams,WSH,101
 gc7de,WR,DeVonta Smith,PHI,137.1
 gc7de,WR,Garrett Wilson,NYJ,147.6
 gc7de,WR,Omar Cooper Jr.,NYJ,62.6
@@ -131,7 +133,7 @@ gc7de,TE,Kenyon Sadiq,NYJ,65
 gc7de,D/ST,Bears D/ST,CHI,95
 gc7de,D/ST,Buccaneers D/ST,TB,99
 gc7de,K,Cam Little,JAX,129
-gc7de,IR,Antonio Williams,WSH,101
+gc7de,IR,David Montgomery,HOU,75.7
 gc7de,IR,Jeremiyah Love,ARI,53.4
 i-heart-gingers,QB,Aaron Rodgers,FA,148.74
 i-heart-gingers,QB,Drew Lock,SEA,62.38
@@ -151,13 +153,13 @@ i-heart-gingers,D/ST,Ravens D/ST,BAL,53
 i-heart-gingers,K,Cairo Santos,CHI,104
 i-heart-gingers,K,Jason Myers,SEA,96
 i-heart-gingers,IR,Romeo Doubs,NE,62
+mount-olympus,QB,Anthony Richardson Sr.,IND,18.34
 mount-olympus,QB,Dak Prescott,DAL,271.12
 mount-olympus,QB,Sam Darnold,SEA,113.64
 mount-olympus,RB,Breece Hall,NYJ,90.3
 mount-olympus,RB,Christian McCaffrey,SF,271.1
 mount-olympus,RB,Emmett Johnson,KC,145.8
 mount-olympus,RB,Kyle Monangai,CHI,84.8
-mount-olympus,RB,Roschon Johnson,CHI,31.9
 mount-olympus,RB,Samaje Perine,CIN,84.6
 mount-olympus,WR,Brian Thomas Jr.,JAX,50.1
 mount-olympus,WR,Caleb Douglas,MIA,94.6
@@ -264,5 +266,6 @@ vancouver-panties,TE,Kyle Pitts Sr.,ATL,90.3
 vancouver-panties,D/ST,Titans D/ST,TEN,26
 vancouver-panties,D/ST,Vikings D/ST,MIN,129
 vancouver-panties,K,Brandon Aubrey,DAL,115
+vancouver-panties,K,Justin Tucker,KC,9
 vancouver-panties,IR,De'Von Achane,MIA,24.6
 vancouver-panties,IR,Lamar Jackson,BAL,79.08
