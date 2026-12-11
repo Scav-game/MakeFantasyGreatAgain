@@ -28,7 +28,8 @@ export default function HistoryPage() {
         <section id="stats" className="mb-16">
           <SectionHeading title="Franchise History" />
           <p className="mb-6 max-w-2xl text-sm text-muted-foreground">
-            Click any column to sort — best (or worst) team by any stat, at a glance.
+            Click any column to sort — best (or worst) team by any stat, at a glance. Franchise Score = 10 per
+            title + 3 per playoff win + 2 per playoff appearance + (all-time wins − losses).
           </p>
           <HistoryTable />
         </section>

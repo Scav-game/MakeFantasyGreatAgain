@@ -16,6 +16,7 @@ type ColumnKey =
   | "playoffAppearances"
   | "playoffWins"
   | "championships"
+  | "franchiseScore"
 
 const COLUMNS: { key: ColumnKey; label: string; align: "left" | "right" }[] = [
   { key: "team", label: "Team", align: "left" },
@@ -27,6 +28,7 @@ const COLUMNS: { key: ColumnKey; label: string; align: "left" | "right" }[] = [
   { key: "playoffAppearances", label: "Playoff Apps", align: "right" },
   { key: "playoffWins", label: "Playoff Wins", align: "right" },
   { key: "championships", label: "Titles", align: "right" },
+  { key: "franchiseScore", label: "Franchise Score", align: "right" },
 ]
 
 function sortValue(row: HistoryStatsRow, key: ColumnKey): number | string {
@@ -40,7 +42,7 @@ function sortValue(row: HistoryStatsRow, key: ColumnKey): number | string {
 
 export function HistoryTable() {
   const rows = getHistoryStats()
-  const [sortKey, setSortKey] = useState<ColumnKey>("championships")
+  const [sortKey, setSortKey] = useState<ColumnKey>("franchiseScore")
   const [dir, setDir] = useState<"asc" | "desc">("desc")
 
   function handleSort(key: ColumnKey) {
@@ -61,7 +63,7 @@ export function HistoryTable() {
 
   return (
     <div className="overflow-x-auto rounded-xl border border-border bg-card/60">
-      <table className="w-full min-w-[860px] text-left text-sm">
+      <table className="w-full min-w-[980px] text-left text-sm">
         <thead>
           <tr className="text-[11px] uppercase tracking-wider text-muted-foreground">
             {COLUMNS.map((col) => (
@@ -106,6 +108,7 @@ export function HistoryTable() {
               >
                 {row.championships}
               </td>
+              <td className="px-4 py-3 text-right font-display font-semibold text-gold">{row.franchiseScore}</td>
             </tr>
           ))}
         </tbody>

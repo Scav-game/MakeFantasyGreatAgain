@@ -12,6 +12,7 @@ export type HistoryStatsRow = {
   playoffAppearances: number
   playoffWins: number
   championships: number
+  franchiseScore: number
 }
 
 export type AllTimeTotals = {
@@ -51,6 +52,14 @@ export function getAllTimeTotals(team: Team): AllTimeTotals {
   }
 }
 
+/**
+ * Franchise Score: 10 per championship + 3 per playoff win + 2 per playoff
+ * appearance + (all-time wins - all-time losses).
+ */
+export function getFranchiseScore(championships: number, playoffWins: number, playoffAppearances: number, wins: number, losses: number): number {
+  return championships * 10 + playoffWins * 3 + playoffAppearances * 2 + (wins - losses)
+}
+
 export function getHistoryStats(): HistoryStatsRow[] {
   return TEAMS.map((team) => {
     const { history } = team
@@ -69,6 +78,7 @@ export function getHistoryStats(): HistoryStatsRow[] {
       playoffAppearances: history.playoffAppearances,
       playoffWins: history.playoffWins,
       championships: history.championships,
+      franchiseScore: getFranchiseScore(history.championships, history.playoffWins, history.playoffAppearances, wins, losses),
     }
   })
 }
