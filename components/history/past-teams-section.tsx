@@ -123,7 +123,7 @@ function PastTeamModal({ team, onClose }: { team: PastTeam; onClose: () => void 
           />
           <StatRow label="Win PCT" value={formatWinPct(winPct)} />
           <StatRow label="Total Points For" value={team.totalPointsFor.toLocaleString()} />
-          <StatRow label="Playoff Appearances" value={String(team.playoffAppearances)} />
+          <StatRow label="Playoff Berths" value={String(team.playoffAppearances)} />
           <StatRow label="Playoff Wins" value={String(team.playoffWins)} />
           <StatRow
             label="Championships"

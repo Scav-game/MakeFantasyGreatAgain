@@ -136,7 +136,7 @@ function TeamHistoryCard({ team }: { team: Team }) {
           accent={team.colors.accent}
         />
         <HistoryRow label="Total Points For" value={allTime.totalPointsFor.toLocaleString()} />
-        <HistoryRow label="Playoff Appearances" value={String(history.playoffAppearances)} />
+        <HistoryRow label="Playoff Berths" value={String(history.playoffAppearances)} />
         <HistoryRow label="Playoff Wins" value={String(history.playoffWins)} />
         <HistoryRow
           label="Championships"

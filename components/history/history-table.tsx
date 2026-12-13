@@ -25,7 +25,7 @@ const COLUMNS: { key: ColumnKey; label: string; align: "left" | "right" }[] = [
   { key: "winPct", label: "Win PCT", align: "right" },
   { key: "totalPointsFor", label: "Total PF", align: "right" },
   { key: "pointsPerYear", label: "PF / Year", align: "right" },
-  { key: "playoffAppearances", label: "Playoff Apps", align: "right" },
+  { key: "playoffAppearances", label: "Playoff Berths", align: "right" },
   { key: "playoffWins", label: "Playoff Wins", align: "right" },
   { key: "championships", label: "Titles", align: "right" },
   { key: "franchiseScore", label: "Franchise Score", align: "right" },
