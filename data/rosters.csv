@@ -98,7 +98,6 @@ englewood-ninjas,IR,Brian Robinson Jr.,ATL,53.1
 englewood-ninjas,IR,Tank Bigsby,PHI,17.1
 fort-bragg,QB,Patrick Mahomes,KC,222.72
 fort-bragg,RB,Ameer Abdullah,JAX,28.4
-fort-bragg,RB,Devin Singletary,NYG,55.8
 fort-bragg,RB,Dylan Sampson,CLE,55.3
 fort-bragg,RB,Emanuel Wilson,SEA,86
 fort-bragg,RB,Kaytron Allen,MIA,13.3
@@ -106,6 +105,7 @@ fort-bragg,RB,Zach Charbonnet,SEA,61.4
 fort-bragg,WR,Deebo Samuel Sr.,SF,110.9
 fort-bragg,WR,Denzel Boston,CLE,108.2
 fort-bragg,WR,Harrison Wallace III,ARI,38.9
+fort-bragg,WR,Josh Cameron,JAX,70.7
 fort-bragg,WR,Keenan Allen,SF,125.2
 fort-bragg,WR,Malachi Fields,NYG,95.9
 fort-bragg,WR,Xavier Restrepo,TEN,21.2
@@ -118,11 +118,11 @@ fort-bragg,IR,Tyrone Tracy Jr.,NYG,31.9
 gc7de,QB,Cam Ward,TEN,192.4
 gc7de,QB,Joe Milton III,PHI,60.04
 gc7de,QB,Justin Herbert,LAC,124.3
+gc7de,RB,Audric Estime,NO,37.4
 gc7de,RB,Omarion Hampton,LAC,120.8
 gc7de,RB,Quinshon Judkins,CLE,127.2
 gc7de,RB,Tyler Allgeier,ARI,132.8
 gc7de,RB,Woody Marks,HOU,95.1
-gc7de,WR,Antonio Williams,WSH,101
 gc7de,WR,DeVonta Smith,PHI,137.1
 gc7de,WR,Garrett Wilson,NYJ,147.6
 gc7de,WR,Omar Cooper Jr.,NYJ,62.6
@@ -133,7 +133,7 @@ gc7de,TE,Kenyon Sadiq,NYJ,65
 gc7de,D/ST,Bears D/ST,CHI,95
 gc7de,D/ST,Buccaneers D/ST,TB,99
 gc7de,K,Cam Little,JAX,129
-gc7de,IR,David Montgomery,HOU,75.7
+gc7de,IR,Antonio Williams,WSH,101
 gc7de,IR,Jeremiyah Love,ARI,53.4
 i-heart-gingers,QB,Aaron Rodgers,FA,148.74
 i-heart-gingers,QB,Drew Lock,SEA,62.38
