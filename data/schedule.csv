@@ -12,7 +12,7 @@ pakistan-bombers,10,pluto-shraazinatorz,9-Nov-26,yes,126.86,151.24
 pakistan-bombers,11,BYE,16-Nov-26,no,,
 pakistan-bombers,12,beer,23-Nov-26,no,167.5,130.54
 pakistan-bombers,13,fort-bragg,30-Nov-26,yes,112.4,103.5
-pakistan-bombers,14,englewood-ninjas,7-Dec-26,yes,,
+pakistan-bombers,14,englewood-ninjas,7-Dec-26,yes,153.18,148.58
 pluto-shraazinatorz,1,vancouver-panties,7-Sep-26,no,134.66,76.86
 pluto-shraazinatorz,2,amon-ra-dawgin,14-Sep-26,no,125.92,82.16
 pluto-shraazinatorz,3,doobs-agency,21-Sep-26,no,144.06,117.36
@@ -26,7 +26,7 @@ pluto-shraazinatorz,10,pakistan-bombers,9-Nov-26,no,151.24,126.86
 pluto-shraazinatorz,11,BYE,16-Nov-26,no,,
 pluto-shraazinatorz,12,the-watermark,23-Nov-26,no,87.54,174.6
 pluto-shraazinatorz,13,gc7de,30-Nov-26,no,95.18,145.8
-pluto-shraazinatorz,14,mount-olympus,7-Dec-26,yes,,
+pluto-shraazinatorz,14,mount-olympus,7-Dec-26,yes,152.74,104.5
 nabers-in-paris,1,pakistan-bombers,7-Sep-26,yes,92.82,139.42
 nabers-in-paris,2,fort-bragg,14-Sep-26,yes,62.22,83.68
 nabers-in-paris,3,mount-olympus,21-Sep-26,no,69.74,89.34
@@ -54,7 +54,7 @@ mount-olympus,10,doobs-agency,9-Nov-26,no,179.42,112.96
 mount-olympus,11,vancouver-panties,16-Nov-26,yes,139.5,96.94
 mount-olympus,12,fort-bragg,23-Nov-26,no,110.24,78.86
 mount-olympus,13,englewood-ninjas,30-Nov-26,no,97.92,98.92
-mount-olympus,14,pluto-shraazinatorz,7-Dec-26,no,,
+mount-olympus,14,pluto-shraazinatorz,7-Dec-26,no,104.5,152.74
 the-watermark,1,beer,7-Sep-26,yes,165.66,113.5
 the-watermark,2,gc7de,14-Sep-26,no,114.52,81.68
 the-watermark,3,amon-ra-dawgin,21-Sep-26,no,142.7,74.38
@@ -82,7 +82,7 @@ doobs-agency,10,mount-olympus,9-Nov-26,yes,112.96,179.42
 doobs-agency,11,BYE,16-Nov-26,no,,
 doobs-agency,12,i-heart-gingers,23-Nov-26,no,122.64,105.12
 doobs-agency,13,the-watermark,30-Nov-26,yes,129.34,101.06
-doobs-agency,14,amon-ra-dawgin,7-Dec-26,no,,
+doobs-agency,14,amon-ra-dawgin,7-Dec-26,no,120.94,102.8
 englewood-ninjas,1,fort-bragg,7-Sep-26,no,98.3,65.52
 englewood-ninjas,2,i-heart-gingers,14-Sep-26,no,156.48,106.4
 englewood-ninjas,3,beer,21-Sep-26,no,134.04,129
@@ -96,7 +96,7 @@ englewood-ninjas,10,BYE,9-Nov-26,no,,
 englewood-ninjas,11,amon-ra-dawgin,16-Nov-26,no,84.1,76.44
 englewood-ninjas,12,gc7de,23-Nov-26,yes,143.34,148.32
 englewood-ninjas,13,mount-olympus,30-Nov-26,yes,98.92,97.92
-englewood-ninjas,14,pakistan-bombers,7-Dec-26,no,,
+englewood-ninjas,14,pakistan-bombers,7-Dec-26,no,148.58,153.18
 gc7de,1,doobs-agency,7-Sep-26,yes,100.26,107.06
 gc7de,2,the-watermark,14-Sep-26,yes,81.68,114.52
 gc7de,3,fort-bragg,21-Sep-26,no,111.04,87.94
@@ -110,7 +110,7 @@ gc7de,10,amon-ra-dawgin,9-Nov-26,no,112.04,107.08
 gc7de,11,chicago-zestiest,16-Nov-26,no,112.82,64.6
 gc7de,12,englewood-ninjas,23-Nov-26,no,148.32,143.34
 gc7de,13,pluto-shraazinatorz,30-Nov-26,yes,145.8,95.18
-gc7de,14,beer,7-Dec-26,yes,,
+gc7de,14,beer,7-Dec-26,yes,99.64,145.56
 i-heart-gingers,1,mount-olympus,7-Sep-26,no,87.28,105.1
 i-heart-gingers,2,englewood-ninjas,14-Sep-26,yes,106.4,156.48
 i-heart-gingers,3,vancouver-panties,21-Sep-26,no,111.68,115.44
@@ -124,7 +124,7 @@ i-heart-gingers,10,beer,9-Nov-26,no,116.6,111.14
 i-heart-gingers,11,fort-bragg,16-Nov-26,no,91.88,91.06
 i-heart-gingers,12,doobs-agency,23-Nov-26,yes,105.12,122.64
 i-heart-gingers,13,BYE,30-Nov-26,no,,
-i-heart-gingers,14,chicago-zestiest,7-Dec-26,yes,,
+i-heart-gingers,14,chicago-zestiest,7-Dec-26,yes,133.78,67.94
 amon-ra-dawgin,1,chicago-zestiest,7-Sep-26,no,137.7,122.3
 amon-ra-dawgin,2,pluto-shraazinatorz,14-Sep-26,yes,82.16,125.92
 amon-ra-dawgin,3,the-watermark,21-Sep-26,yes,74.38,142.7
@@ -138,7 +138,7 @@ amon-ra-dawgin,10,gc7de,9-Nov-26,yes,107.08,112.04
 amon-ra-dawgin,11,englewood-ninjas,16-Nov-26,yes,76.44,84.1
 amon-ra-dawgin,12,nabers-in-paris,23-Nov-26,yes,93.22,74.82
 amon-ra-dawgin,13,BYE,30-Nov-26,no,,
-amon-ra-dawgin,14,doobs-agency,7-Dec-26,yes,,
+amon-ra-dawgin,14,doobs-agency,7-Dec-26,yes,102.8,120.94
 fort-bragg,1,englewood-ninjas,7-Sep-26,yes,65.52,98.3
 fort-bragg,2,nabers-in-paris,14-Sep-26,no,83.68,62.22
 fort-bragg,3,gc7de,21-Sep-26,yes,87.94,111.04
@@ -152,7 +152,7 @@ fort-bragg,10,the-watermark,9-Nov-26,no,127.12,113.58
 fort-bragg,11,i-heart-gingers,16-Nov-26,yes,91.06,91.88
 fort-bragg,12,mount-olympus,23-Nov-26,yes,78.86,110.24
 fort-bragg,13,pakistan-bombers,30-Nov-26,no,103.5,112.4
-fort-bragg,14,vancouver-panties,7-Dec-26,yes,,
+fort-bragg,14,vancouver-panties,7-Dec-26,yes,73.52,82.54
 chicago-zestiest,1,amon-ra-dawgin,7-Sep-26,yes,122.3,137.7
 chicago-zestiest,2,doobs-agency,14-Sep-26,yes,78.5,167.68
 chicago-zestiest,3,pakistan-bombers,21-Sep-26,yes,86.02,140.32
@@ -166,7 +166,7 @@ chicago-zestiest,10,BYE,9-Nov-26,no,,
 chicago-zestiest,11,gc7de,16-Nov-26,yes,64.6,112.82
 chicago-zestiest,12,vancouver-panties,23-Nov-26,yes,95.24,109.02
 chicago-zestiest,13,nabers-in-paris,30-Nov-26,no,106.48,73.52
-chicago-zestiest,14,i-heart-gingers,7-Dec-26,no,,
+chicago-zestiest,14,i-heart-gingers,7-Dec-26,no,67.94,133.78
 vancouver-panties,1,pluto-shraazinatorz,7-Sep-26,yes,76.86,134.66
 vancouver-panties,2,pakistan-bombers,14-Sep-26,yes,130.9,102.46
 vancouver-panties,3,i-heart-gingers,21-Sep-26,yes,115.44,111.68
@@ -180,7 +180,7 @@ vancouver-panties,10,nabers-in-paris,9-Nov-26,yes,121.92,63.32
 vancouver-panties,11,mount-olympus,16-Nov-26,no,96.94,139.5
 vancouver-panties,12,chicago-zestiest,23-Nov-26,no,109.02,95.24
 vancouver-panties,13,beer,30-Nov-26,yes,78.36,102.92
-vancouver-panties,14,fort-bragg,7-Dec-26,no,,
+vancouver-panties,14,fort-bragg,7-Dec-26,no,82.54,73.52
 beer,1,the-watermark,7-Sep-26,no,113.5,165.66
 beer,2,mount-olympus,14-Sep-26,yes,107.98,113.46
 beer,3,englewood-ninjas,21-Sep-26,yes,129,134.04
@@ -194,4 +194,4 @@ beer,10,i-heart-gingers,9-Nov-26,yes,111.14,116.6
 beer,11,BYE,16-Nov-26,no,,
 beer,12,pakistan-bombers,23-Nov-26,yes,130.54,167.5
 beer,13,vancouver-panties,30-Nov-26,no,102.92,78.36
-beer,14,gc7de,7-Dec-26,no,,
+beer,14,gc7de,7-Dec-26,no,145.56,99.64
