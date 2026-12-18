@@ -1,6 +1,6 @@
 teamSlug,pos,name,nflTeam,points
 amon-ra-dawgin,QB,Trevor Lawrence,JAX,224.88
-amon-ra-dawgin,RB,Kaelon Black,SF,72.5
+amon-ra-dawgin,RB,Kaelon Black,SF,81.6
 amon-ra-dawgin,RB,Rachaad White,WSH,82
 amon-ra-dawgin,RB,Saquon Barkley,PHI,102.8
 amon-ra-dawgin,RB,Travis Etienne Jr.,NO,85.1
@@ -29,13 +29,13 @@ beer,WR,Amon-Ra St. Brown,DET,257
 beer,WR,Jahan Dotson,ATL,74.3
 beer,WR,Jalen Coker,CAR,142.2
 beer,WR,Khalil Shakir,BUF,146.6
-beer,WR,Ladd McConkey,LAC,113.3
-beer,WR,Quentin Johnston,LAC,82.8
+beer,WR,Ladd McConkey,LAC,117.6
+beer,WR,Quentin Johnston,LAC,93.3
 beer,WR,Travis Hunter,JAX,47.2
 beer,TE,Dallas Goedert,PHI,80.7
 beer,TE,Harold Fannin Jr.,CLE,156.9
 beer,D/ST,Seahawks D/ST,SEA,122
-beer,K,Eddy Pineiro,SF,90
+beer,K,Eddy Pineiro,SF,94
 beer,K,Matt Gay,LV,128
 chicago-zestiest,QB,Fernando Mendoza,LV,61.32
 chicago-zestiest,QB,Kirk Cousins,MIN,230.54
@@ -50,7 +50,7 @@ chicago-zestiest,WR,Ja'Kobi Lane,BAL,38
 chicago-zestiest,WR,Jakobi Meyers,JAX,147.6
 chicago-zestiest,WR,Jordan Addison,MIN,70
 chicago-zestiest,WR,Jordyn Tyson,NO,50.2
-chicago-zestiest,WR,Mike Evans,SF,135.8
+chicago-zestiest,WR,Mike Evans,SF,145.6
 chicago-zestiest,WR,Xavier Worthy,KC,87.1
 chicago-zestiest,TE,Tyler Higbee,LAR,83.8
 chicago-zestiest,D/ST,Steelers D/ST,PIT,111
@@ -76,7 +76,7 @@ doobs-agency,D/ST,Patriots D/ST,NE,67
 doobs-agency,K,Andy Borregales,NE,94
 doobs-agency,K,Wil Lutz,DEN,106
 doobs-agency,IR,Davante Adams,LAR,102
-englewood-ninjas,QB,Brock Purdy,SF,282.36
+englewood-ninjas,QB,Brock Purdy,SF,296.54
 englewood-ninjas,QB,Jacoby Brissett,BAL,172.66
 englewood-ninjas,RB,Bam Knight,ARI,37.9
 englewood-ninjas,RB,Chris Rodriguez Jr.,JAX,85
@@ -93,7 +93,7 @@ englewood-ninjas,TE,Brock Bowers,LV,158.3
 englewood-ninjas,TE,Michael Mayer,LV,111
 englewood-ninjas,D/ST,49ers D/ST,SF,123
 englewood-ninjas,D/ST,Commanders D/ST,WSH,72
-englewood-ninjas,K,Cameron Dicker,LAC,104
+englewood-ninjas,K,Cameron Dicker,LAC,103
 englewood-ninjas,IR,Brian Robinson Jr.,ATL,53.1
 fort-bragg,QB,Patrick Mahomes,KC,236.64
 fort-bragg,RB,Dylan Sampson,CLE,71.4
@@ -102,10 +102,10 @@ fort-bragg,RB,Jawhar Jordan,HOU,18.6
 fort-bragg,RB,Sean Tucker,TB,24.3
 fort-bragg,RB,Tyrone Tracy Jr.,NYG,34.1
 fort-bragg,RB,Zach Charbonnet,SEA,78.3
-fort-bragg,WR,Deebo Samuel Sr.,SF,126.5
+fort-bragg,WR,Deebo Samuel Sr.,SF,134.6
 fort-bragg,WR,Denzel Boston,CLE,111.4
 fort-bragg,WR,Harrison Wallace III,ARI,38.9
-fort-bragg,WR,Keenan Allen,SF,131.1
+fort-bragg,WR,Keenan Allen,SF,134.4
 fort-bragg,WR,Malachi Fields,NYG,95.9
 fort-bragg,WR,Xavier Restrepo,TEN,27.1
 fort-bragg,TE,Cade Otton,TB,88.2
@@ -114,10 +114,9 @@ fort-bragg,D/ST,Bills D/ST,BUF,66
 fort-bragg,D/ST,Jets D/ST,NYJ,69
 fort-bragg,K,Tyler Bass,BUF,137
 gc7de,QB,Cam Ward,TEN,213.94
-gc7de,QB,Joe Milton III,PHI,62
-gc7de,QB,Justin Herbert,LAC,163.94
+gc7de,QB,Justin Herbert,LAC,179.32
 gc7de,RB,Audric Estime,NO,38.2
-gc7de,RB,Omarion Hampton,LAC,135.4
+gc7de,RB,Omarion Hampton,LAC,142.3
 gc7de,RB,Quinshon Judkins,CLE,127.2
 gc7de,RB,Tyler Allgeier,ARI,132.8
 gc7de,RB,Woody Marks,HOU,103.6
@@ -131,6 +130,7 @@ gc7de,TE,Tommy Tremble,CAR,103.7
 gc7de,D/ST,Bears D/ST,CHI,94
 gc7de,D/ST,Buccaneers D/ST,TB,108
 gc7de,K,Cam Little,JAX,138
+gc7de,K,Spencer Shrader,IND,134
 gc7de,IR,Antonio Williams,WSH,101
 gc7de,IR,Jeremiyah Love,ARI,53.4
 i-heart-gingers,QB,Aaron Rodgers,FA,148.74
@@ -138,13 +138,13 @@ i-heart-gingers,QB,Drew Lock,SEA,62.38
 i-heart-gingers,QB,Jordan Love,GB,257.48
 i-heart-gingers,RB,Chase Brown,CIN,173.6
 i-heart-gingers,RB,J.K. Dobbins,JAX,73.2
-i-heart-gingers,RB,Keaton Mitchell,LAC,53.9
+i-heart-gingers,RB,Keaton Mitchell,LAC,55.8
 i-heart-gingers,RB,Rhamondre Stevenson,NE,180.3
 i-heart-gingers,WR,Ja'Marr Chase,CIN,252.6
 i-heart-gingers,WR,Matthew Golden,GB,231.8
 i-heart-gingers,WR,Stefon Diggs,WSH,147.5
 i-heart-gingers,WR,Tee Higgins,CIN,191.3
-i-heart-gingers,TE,George Kittle,SF,188.2
+i-heart-gingers,TE,George Kittle,SF,199.2
 i-heart-gingers,TE,Sam LaPorta,DET,130.4
 i-heart-gingers,D/ST,Broncos D/ST,DEN,89
 i-heart-gingers,D/ST,Ravens D/ST,BAL,65
@@ -155,7 +155,7 @@ mount-olympus,QB,Anthony Richardson Sr.,IND,44.84
 mount-olympus,QB,Dak Prescott,DAL,271.12
 mount-olympus,QB,Sam Darnold,SEA,143
 mount-olympus,RB,Breece Hall,NYJ,98.9
-mount-olympus,RB,Christian McCaffrey,SF,297.8
+mount-olympus,RB,Christian McCaffrey,SF,312.9
 mount-olympus,RB,Emmett Johnson,KC,146.2
 mount-olympus,RB,Kyle Monangai,CHI,101
 mount-olympus,RB,Samaje Perine,CIN,87.7
