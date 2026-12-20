@@ -22,13 +22,13 @@ amon-ra-dawgin,IR,Jayden Reed,GB,6.4
 beer,QB,C.J. Stroud,HOU,254.56
 beer,QB,Matthew Stafford,LAR,181.5
 beer,RB,Jacory Croskey-Merritt,WSH,102.6
-beer,RB,James Cook III,BUF,249.3
+beer,RB,James Cook III,BUF,259.3
 beer,RB,Josh Jacobs,GB,72.6
 beer,RB,Kyren Williams,LAR,186.8
 beer,WR,Amon-Ra St. Brown,DET,257
 beer,WR,Jahan Dotson,ATL,74.3
 beer,WR,Jalen Coker,CAR,142.2
-beer,WR,Khalil Shakir,BUF,146.6
+beer,WR,Khalil Shakir,BUF,171.6
 beer,WR,Ladd McConkey,LAC,117.6
 beer,WR,Quentin Johnston,LAC,93.3
 beer,WR,Travis Hunter,JAX,47.2
@@ -66,7 +66,7 @@ doobs-agency,RB,Joe Mixon,FA,
 doobs-agency,RB,Kenneth Walker III,KC,225.9
 doobs-agency,WR,Christian Watson,GB,237.2
 doobs-agency,WR,Cooper Kupp,SEA,108
-doobs-agency,WR,DJ Moore,BUF,147.3
+doobs-agency,WR,DJ Moore,BUF,162.3
 doobs-agency,WR,Marvin Harrison Jr.,HOU,71.4
 doobs-agency,WR,Tetairoa McMillan,CAR,204.3
 doobs-agency,TE,Darnell Washington,PIT,77.1
@@ -110,9 +110,9 @@ fort-bragg,WR,Malachi Fields,NYG,95.9
 fort-bragg,WR,Xavier Restrepo,TEN,27.1
 fort-bragg,TE,Cade Otton,TB,88.2
 fort-bragg,TE,Chig Okonkwo,WSH,76.1
-fort-bragg,D/ST,Bills D/ST,BUF,70
+fort-bragg,D/ST,Bills D/ST,BUF,65
 fort-bragg,D/ST,Jets D/ST,NYJ,69
-fort-bragg,K,Tyler Bass,BUF,137
+fort-bragg,K,Tyler Bass,BUF,146
 gc7de,QB,Cam Ward,TEN,213.94
 gc7de,QB,Justin Herbert,LAC,179.32
 gc7de,RB,Audric Estime,NO,38.2
@@ -123,11 +123,11 @@ gc7de,WR,Antonio Williams,WSH,101
 gc7de,WR,DeVonta Smith,PHI,157
 gc7de,WR,Garrett Wilson,NYJ,157.2
 gc7de,WR,Omar Cooper Jr.,NYJ,67.5
-gc7de,WR,Rome Odunze,CHI,167.9
+gc7de,WR,Rome Odunze,CHI,179.4
 gc7de,WR,Zay Flowers,BAL,196.1
 gc7de,TE,Isaiah Likely,NYG,207.3
 gc7de,TE,Tommy Tremble,CAR,103.7
-gc7de,D/ST,Bears D/ST,CHI,104
+gc7de,D/ST,Bears D/ST,CHI,95
 gc7de,D/ST,Buccaneers D/ST,TB,108
 gc7de,K,Cam Little,JAX,138
 gc7de,K,Spencer Shrader,IND,134
@@ -148,7 +148,7 @@ i-heart-gingers,TE,George Kittle,SF,199.2
 i-heart-gingers,TE,Sam LaPorta,DET,130.4
 i-heart-gingers,D/ST,Broncos D/ST,DEN,89
 i-heart-gingers,D/ST,Ravens D/ST,BAL,65
-i-heart-gingers,K,Cairo Santos,CHI,120
+i-heart-gingers,K,Cairo Santos,CHI,121
 i-heart-gingers,K,Jason Myers,SEA,119
 i-heart-gingers,IR,Romeo Doubs,NE,71.4
 mount-olympus,QB,Anthony Richardson Sr.,IND,44.84
@@ -157,12 +157,12 @@ mount-olympus,QB,Sam Darnold,SEA,159.74
 mount-olympus,RB,Breece Hall,NYJ,98.9
 mount-olympus,RB,Christian McCaffrey,SF,312.9
 mount-olympus,RB,Emmett Johnson,KC,146.2
-mount-olympus,RB,Kyle Monangai,CHI,111.9
+mount-olympus,RB,Kyle Monangai,CHI,113.9
 mount-olympus,RB,Samaje Perine,CIN,87.7
 mount-olympus,WR,Brian Thomas Jr.,JAX,52.1
 mount-olympus,WR,Caleb Douglas,MIA,107
 mount-olympus,WR,Courtland Sutton,DEN,70.5
-mount-olympus,WR,Luther Burden III,CHI,174
+mount-olympus,WR,Luther Burden III,CHI,190.9
 mount-olympus,WR,Rashee Rice,KC,109.3
 mount-olympus,TE,Gavin Bartholomew,MIN,27.5
 mount-olympus,TE,Pat Freiermuth,PIT,122.6
@@ -210,7 +210,7 @@ pakistan-bombers,K,Evan McPherson,CIN,123
 pakistan-bombers,IR,Darnell Mooney,NYG,49.1
 pakistan-bombers,IR,Puka Nacua,LAR,173.6
 pluto-shraazinatorz,QB,Bo Nix,DEN,183.34
-pluto-shraazinatorz,QB,Josh Allen,BUF,301.9
+pluto-shraazinatorz,QB,Josh Allen,BUF,328.08
 pluto-shraazinatorz,RB,Aaron Jones Sr.,MIN,147.2
 pluto-shraazinatorz,RB,Derrick Henry,BAL,198.58
 pluto-shraazinatorz,RB,Jaylen Warren,PIT,181.5
@@ -228,9 +228,9 @@ pluto-shraazinatorz,D/ST,Jaguars D/ST,JAX,88
 pluto-shraazinatorz,K,Jason Sanders,NYJ,140
 pluto-shraazinatorz,K,Ka'imi Fairbairn,HOU,140
 pluto-shraazinatorz,IR,Jake Ferguson,DAL,54.6
-the-watermark,QB,Caleb Williams,CHI,200.1
+the-watermark,QB,Caleb Williams,CHI,220.56
 the-watermark,RB,Braelon Allen,NYJ,136.7
-the-watermark,RB,D'Andre Swift,CHI,203.8
+the-watermark,RB,D'Andre Swift,CHI,214.9
 the-watermark,RB,Jahmyr Gibbs,DET,352.9
 the-watermark,RB,Jonah Coleman,DEN,140.2
 the-watermark,RB,Josh Williams,TB,7.7
@@ -238,7 +238,7 @@ the-watermark,WR,Brandon Aiyuk,FA,
 the-watermark,WR,Chris Olave,NO,216
 the-watermark,WR,Elic Ayomanor,TEN,87.8
 the-watermark,WR,Jameson Williams,DET,182.9
-the-watermark,WR,Kalif Raymond,CHI,96.4
+the-watermark,WR,Kalif Raymond,CHI,104
 the-watermark,WR,Savion Williams,GB,52.4
 the-watermark,TE,Brenton Strange,JAX,95.9
 the-watermark,TE,Darren Waller,CAR,103
