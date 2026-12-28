@@ -1,5 +1,5 @@
 teamSlug,pos,name,nflTeam,points
-amon-ra-dawgin,QB,Trevor Lawrence,JAX,224.88
+amon-ra-dawgin,QB,Trevor Lawrence,JAX,238.52
 amon-ra-dawgin,RB,Kaelon Black,SF,82.6
 amon-ra-dawgin,RB,Rachaad White,WSH,90.6
 amon-ra-dawgin,RB,Saquon Barkley,PHI,110.4
@@ -39,14 +39,14 @@ beer,K,Eddy Pineiro,SF,106
 beer,K,Matt Gay,LV,152
 chicago-zestiest,QB,Fernando Mendoza,LV,100.52
 chicago-zestiest,QB,Kirk Cousins,MIN,262.66
-chicago-zestiest,RB,Bhayshul Tuten,JAX,183.6
+chicago-zestiest,RB,Bhayshul Tuten,JAX,195.1
 chicago-zestiest,RB,Jaylen Wright,MIA,31.7
 chicago-zestiest,RB,Jordan Mason,MIN,85.8
 chicago-zestiest,RB,Ollie Gordon II,MIA,143.5
 chicago-zestiest,RB,RJ Harvey,DEN,125
 chicago-zestiest,WR,Emeka Egbuka,TB,148.8
 chicago-zestiest,WR,Germie Bernard,PIT,110.4
-chicago-zestiest,WR,Jakobi Meyers,JAX,147.6
+chicago-zestiest,WR,Jakobi Meyers,JAX,163.2
 chicago-zestiest,WR,Jordan Addison,MIN,100.8
 chicago-zestiest,WR,Jordyn Tyson,NO,72.6
 chicago-zestiest,WR,Mike Evans,SF,145.6
@@ -76,10 +76,10 @@ doobs-agency,D/ST,Patriots D/ST,NE,69
 doobs-agency,K,Andy Borregales,NE,108
 doobs-agency,K,Wil Lutz,DEN,128
 doobs-agency,IR,Davante Adams,LAR,102
-englewood-ninjas,QB,Brock Purdy,SF,301.18
+englewood-ninjas,QB,Brock Purdy,SF,299.18
 englewood-ninjas,RB,Bam Knight,ARI,41.3
 englewood-ninjas,RB,Brian Robinson Jr.,ATL,65.1
-englewood-ninjas,RB,Chris Rodriguez Jr.,JAX,86.5
+englewood-ninjas,RB,Chris Rodriguez Jr.,JAX,86.8
 englewood-ninjas,RB,Jonathan Taylor,IND,252.1
 englewood-ninjas,RB,Raheim Sanders,CLE,60.3
 englewood-ninjas,RB,Rico Dowdle,PIT,79.5
@@ -91,10 +91,10 @@ englewood-ninjas,WR,Rashid Shaheed,SEA,57.7
 englewood-ninjas,TE,AJ Barner,SEA,110.2
 englewood-ninjas,TE,Brock Bowers,LV,197.3
 englewood-ninjas,TE,Michael Mayer,LV,114.8
-englewood-ninjas,D/ST,49ers D/ST,SF,126
+englewood-ninjas,D/ST,49ers D/ST,SF,128
 englewood-ninjas,D/ST,Commanders D/ST,WSH,90
 englewood-ninjas,K,Cameron Dicker,LAC,112
-fort-bragg,QB,Patrick Mahomes,KC,257.24
+fort-bragg,QB,Patrick Mahomes,KC,256.94
 fort-bragg,RB,Dylan Sampson,CLE,88.2
 fort-bragg,RB,Emanuel Wilson,SEA,118.7
 fort-bragg,RB,Jawhar Jordan,HOU,20.6
@@ -128,7 +128,7 @@ gc7de,TE,Isaiah Likely,NYG,211.3
 gc7de,TE,Tommy Tremble,CAR,120.6
 gc7de,D/ST,Bears D/ST,CHI,103
 gc7de,D/ST,Buccaneers D/ST,TB,125
-gc7de,K,Cam Little,JAX,150
+gc7de,K,Cam Little,JAX,168
 gc7de,K,Spencer Shrader,IND,141
 gc7de,IR,Jeremiyah Love,ARI,67.2
 gc7de,IR,Quinshon Judkins,CLE,132.2
@@ -136,7 +136,7 @@ i-heart-gingers,QB,Aaron Rodgers,FA,148.74
 i-heart-gingers,QB,Drew Lock,SEA,62.38
 i-heart-gingers,QB,Jordan Love,GB,299.98
 i-heart-gingers,RB,Chase Brown,CIN,184.7
-i-heart-gingers,RB,J.K. Dobbins,JAX,79.8
+i-heart-gingers,RB,J.K. Dobbins,JAX,89.7
 i-heart-gingers,RB,Keaton Mitchell,LAC,56.5
 i-heart-gingers,RB,Rhamondre Stevenson,NE,205.1
 i-heart-gingers,WR,Ja'Marr Chase,CIN,293.7
@@ -151,7 +151,7 @@ i-heart-gingers,K,Cairo Santos,CHI,124
 i-heart-gingers,K,Jason Myers,SEA,129
 i-heart-gingers,IR,Romeo Doubs,NE,78.8
 mount-olympus,QB,Anthony Richardson Sr.,IND,77.66
-mount-olympus,QB,Dak Prescott,DAL,299.16
+mount-olympus,QB,Dak Prescott,DAL,319.04
 mount-olympus,QB,Sam Darnold,SEA,170.96
 mount-olympus,RB,Breece Hall,NYJ,112.8
 mount-olympus,RB,Christian McCaffrey,SF,322.6
@@ -165,7 +165,7 @@ mount-olympus,WR,Rashee Rice,KC,131.6
 mount-olympus,TE,Gavin Bartholomew,MIN,27.5
 mount-olympus,TE,Pat Freiermuth,PIT,132
 mount-olympus,TE,T.J. Hockenson,MIN,160.8
-mount-olympus,D/ST,Chiefs D/ST,KC,107
+mount-olympus,D/ST,Chiefs D/ST,KC,110
 mount-olympus,D/ST,Saints D/ST,NO,68
 mount-olympus,K,Andre Szmyt,CLE,133
 mount-olympus,IR,Jayden Higgins,HOU,
@@ -192,7 +192,7 @@ pakistan-bombers,QB,Bryce Young,CAR,282.96
 pakistan-bombers,QB,Jayden Daniels,WSH,202.38
 pakistan-bombers,RB,Bijan Robinson,ATL,265.1
 pakistan-bombers,RB,Chuba Hubbard,CAR,347.2
-pakistan-bombers,RB,Javonte Williams,DAL,242.1
+pakistan-bombers,RB,Javonte Williams,DAL,248
 pakistan-bombers,RB,Khalil Herbert,ATL,24.9
 pakistan-bombers,RB,Seth McGowan,IND,63.8
 pakistan-bombers,WR,Justin Jefferson,MIN,228.2
@@ -215,7 +215,7 @@ pluto-shraazinatorz,RB,Derrick Henry,BAL,212.38
 pluto-shraazinatorz,RB,Jaylen Warren,PIT,190.5
 pluto-shraazinatorz,RB,Justice Hill,BAL,145.2
 pluto-shraazinatorz,WR,Drake London,ATL,204.7
-pluto-shraazinatorz,WR,George Pickens,DAL,202.6
+pluto-shraazinatorz,WR,George Pickens,DAL,233.9
 pluto-shraazinatorz,WR,Nico Collins,HOU,179.8
 pluto-shraazinatorz,WR,Ted Hurst III,TB,109.2
 pluto-shraazinatorz,WR,Xavier Hutchinson,HOU,126.4
@@ -223,7 +223,7 @@ pluto-shraazinatorz,TE,Juwan Johnson,NO,124.7
 pluto-shraazinatorz,TE,Travis Kelce,KC,193.4
 pluto-shraazinatorz,D/ST,Bengals D/ST,CIN,84
 pluto-shraazinatorz,D/ST,Giants D/ST,NYG,77
-pluto-shraazinatorz,D/ST,Jaguars D/ST,JAX,101
+pluto-shraazinatorz,D/ST,Jaguars D/ST,JAX,106
 pluto-shraazinatorz,K,Jason Sanders,NYJ,159
 pluto-shraazinatorz,K,Ka'imi Fairbairn,HOU,150
 pluto-shraazinatorz,IR,Jake Ferguson,DAL,54.6
@@ -239,7 +239,7 @@ the-watermark,WR,Elic Ayomanor,TEN,114
 the-watermark,WR,Jameson Williams,DET,196.7
 the-watermark,WR,Kalif Raymond,CHI,106.7
 the-watermark,WR,Savion Williams,GB,86.1
-the-watermark,TE,Brenton Strange,JAX,99.9
+the-watermark,TE,Brenton Strange,JAX,107.4
 the-watermark,TE,Darren Waller,CAR,103
 the-watermark,TE,Hunter Henry,NE,130.4
 the-watermark,D/ST,Lions D/ST,DET,90
@@ -254,16 +254,16 @@ vancouver-panties,RB,Cam Skattebo,NYG,136.1
 vancouver-panties,RB,Corey Kiner,NE,44.6
 vancouver-panties,RB,Kenny Gainwell,TB,79.8
 vancouver-panties,RB,Lan Larison,NE,17
-vancouver-panties,WR,CeeDee Lamb,DAL,297.6
+vancouver-panties,WR,CeeDee Lamb,DAL,308.8
 vancouver-panties,WR,DK Metcalf,PIT,150.5
 vancouver-panties,WR,Jerry Jeudy,CLE,83.5
-vancouver-panties,WR,Parker Washington,JAX,164.4
+vancouver-panties,WR,Parker Washington,JAX,165.8
 vancouver-panties,WR,Rashod Bateman,BAL,77.3
 vancouver-panties,TE,Dalton Schultz,HOU,109.4
 vancouver-panties,TE,Kyle Pitts Sr.,ATL,121.4
 vancouver-panties,D/ST,Titans D/ST,TEN,36
 vancouver-panties,D/ST,Vikings D/ST,MIN,152
-vancouver-panties,K,Brandon Aubrey,DAL,121
+vancouver-panties,K,Brandon Aubrey,DAL,129
 vancouver-panties,K,Justin Tucker,KC,34
 vancouver-panties,IR,De'Von Achane,MIA,24.6
 vancouver-panties,IR,Lamar Jackson,BAL,79.08
