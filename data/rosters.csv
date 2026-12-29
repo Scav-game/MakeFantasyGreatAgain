@@ -25,7 +25,7 @@ beer,RB,Jacory Croskey-Merritt,WSH,125.2
 beer,RB,James Cook III,BUF,272.9
 beer,RB,Josh Jacobs,GB,95.7
 beer,RB,Kyren Williams,LAR,211.3
-beer,WR,Amon-Ra St. Brown,DET,263.4
+beer,WR,Amon-Ra St. Brown,DET,278.8
 beer,WR,Jahan Dotson,ATL,105
 beer,WR,Jalen Coker,CAR,161.8
 beer,WR,Khalil Shakir,BUF,194.9
@@ -57,7 +57,7 @@ chicago-zestiest,D/ST,Steelers D/ST,PIT,131
 chicago-zestiest,K,Will Reichard,MIN,140
 chicago-zestiest,IR,Colston Loveland,CHI,99.9
 chicago-zestiest,IR,TreVeyon Henderson,NE,33.8
-doobs-agency,QB,Jared Goff,DET,251.7
+doobs-agency,QB,Jared Goff,DET,264.7
 doobs-agency,QB,Joe Burrow,CIN,333.92
 doobs-agency,RB,Alvin Kamara,NO,114.8
 doobs-agency,RB,Ashton Jeanty,LV,252.1
@@ -99,13 +99,13 @@ fort-bragg,RB,Dylan Sampson,CLE,88.2
 fort-bragg,RB,Emanuel Wilson,SEA,118.7
 fort-bragg,RB,Jawhar Jordan,HOU,20.6
 fort-bragg,RB,Sean Tucker,TB,67.5
-fort-bragg,RB,Tyrone Tracy Jr.,NYG,47.2
+fort-bragg,RB,Tyrone Tracy Jr.,NYG,54
 fort-bragg,RB,Zach Charbonnet,SEA,86
 fort-bragg,WR,Deebo Samuel Sr.,SF,134.6
 fort-bragg,WR,Denzel Boston,CLE,132.9
 fort-bragg,WR,Harrison Wallace III,ARI,67.3
 fort-bragg,WR,Keenan Allen,SF,149.3
-fort-bragg,WR,Malachi Fields,NYG,97.4
+fort-bragg,WR,Malachi Fields,NYG,99.3
 fort-bragg,WR,Xavier Restrepo,TEN,48.7
 fort-bragg,TE,Cade Otton,TB,98
 fort-bragg,TE,Chig Okonkwo,WSH,82.6
@@ -115,7 +115,9 @@ fort-bragg,K,Tyler Bass,BUF,152
 gc7de,QB,Cam Ward,TEN,241.2
 gc7de,QB,Justin Herbert,LAC,199.24
 gc7de,RB,Audric Estime,NO,83.2
+gc7de,RB,Jeremiyah Love,ARI,67.2
 gc7de,RB,Omarion Hampton,LAC,153.1
+gc7de,RB,Quinshon Judkins,CLE,132.2
 gc7de,RB,Tyler Allgeier,ARI,154.7
 gc7de,RB,Woody Marks,HOU,118.1
 gc7de,WR,Antonio Williams,WSH,136.9
@@ -124,14 +126,10 @@ gc7de,WR,Garrett Wilson,NYJ,200.5
 gc7de,WR,Omar Cooper Jr.,NYJ,86.1
 gc7de,WR,Rome Odunze,CHI,189
 gc7de,WR,Zay Flowers,BAL,217.4
-gc7de,TE,Isaiah Likely,NYG,211.3
+gc7de,TE,Isaiah Likely,NYG,233.9
 gc7de,TE,Tommy Tremble,CAR,120.6
-gc7de,D/ST,Bears D/ST,CHI,103
 gc7de,D/ST,Buccaneers D/ST,TB,125
 gc7de,K,Cam Little,JAX,168
-gc7de,K,Spencer Shrader,IND,141
-gc7de,IR,Jeremiyah Love,ARI,67.2
-gc7de,IR,Quinshon Judkins,CLE,132.2
 i-heart-gingers,QB,Aaron Rodgers,FA,148.74
 i-heart-gingers,QB,Drew Lock,SEA,62.38
 i-heart-gingers,QB,Jordan Love,GB,299.98
@@ -144,7 +142,7 @@ i-heart-gingers,WR,Matthew Golden,GB,256.7
 i-heart-gingers,WR,Stefon Diggs,WSH,161.6
 i-heart-gingers,WR,Tee Higgins,CIN,220.2
 i-heart-gingers,TE,George Kittle,SF,203.9
-i-heart-gingers,TE,Sam LaPorta,DET,136.7
+i-heart-gingers,TE,Sam LaPorta,DET,142.2
 i-heart-gingers,D/ST,Broncos D/ST,DEN,101
 i-heart-gingers,D/ST,Ravens D/ST,BAL,85
 i-heart-gingers,K,Cairo Santos,CHI,124
@@ -187,7 +185,7 @@ nabers-in-paris,TE,Tucker Kraft,GB,109.1
 nabers-in-paris,D/ST,Eagles D/ST,PHI,51
 nabers-in-paris,D/ST,Panthers D/ST,CAR,70
 nabers-in-paris,K,Dominic Zvada,NYG,109
-nabers-in-paris,K,Jake Bates,DET,129
+nabers-in-paris,K,Jake Bates,DET,133
 pakistan-bombers,QB,Bryce Young,CAR,282.96
 pakistan-bombers,QB,Jayden Daniels,WSH,202.38
 pakistan-bombers,RB,Bijan Robinson,ATL,265.1
@@ -196,7 +194,7 @@ pakistan-bombers,RB,Javonte Williams,DAL,248
 pakistan-bombers,RB,Khalil Herbert,ATL,24.9
 pakistan-bombers,RB,Seth McGowan,IND,63.8
 pakistan-bombers,WR,Justin Jefferson,MIN,228.2
-pakistan-bombers,WR,Malik Nabers,NYG,207.1
+pakistan-bombers,WR,Malik Nabers,NYG,213.7
 pakistan-bombers,WR,Pat Bryant,DEN,159.8
 pakistan-bombers,WR,Roman Wilson,PIT,67.7
 pakistan-bombers,WR,Ryan Flournoy,DAL,120.5
@@ -222,7 +220,7 @@ pluto-shraazinatorz,WR,Xavier Hutchinson,HOU,126.4
 pluto-shraazinatorz,TE,Juwan Johnson,NO,124.7
 pluto-shraazinatorz,TE,Travis Kelce,KC,193.4
 pluto-shraazinatorz,D/ST,Bengals D/ST,CIN,84
-pluto-shraazinatorz,D/ST,Giants D/ST,NYG,77
+pluto-shraazinatorz,D/ST,Giants D/ST,NYG,84
 pluto-shraazinatorz,D/ST,Jaguars D/ST,JAX,106
 pluto-shraazinatorz,K,Jason Sanders,NYJ,159
 pluto-shraazinatorz,K,Ka'imi Fairbairn,HOU,150
@@ -230,19 +228,19 @@ pluto-shraazinatorz,IR,Jake Ferguson,DAL,54.6
 the-watermark,QB,Caleb Williams,CHI,227.96
 the-watermark,RB,Braelon Allen,NYJ,177.3
 the-watermark,RB,D'Andre Swift,CHI,236.9
-the-watermark,RB,Jahmyr Gibbs,DET,383.1
+the-watermark,RB,Jahmyr Gibbs,DET,407.5
 the-watermark,RB,Jonah Coleman,DEN,166.6
 the-watermark,RB,Josh Williams,TB,16.4
 the-watermark,WR,Brandon Aiyuk,FA,
 the-watermark,WR,Chris Olave,NO,252.3
 the-watermark,WR,Elic Ayomanor,TEN,114
-the-watermark,WR,Jameson Williams,DET,196.7
+the-watermark,WR,Jameson Williams,DET,212.7
 the-watermark,WR,Kalif Raymond,CHI,106.7
 the-watermark,WR,Savion Williams,GB,86.1
 the-watermark,TE,Brenton Strange,JAX,107.4
 the-watermark,TE,Darren Waller,CAR,103
 the-watermark,TE,Hunter Henry,NE,130.4
-the-watermark,D/ST,Lions D/ST,DET,90
+the-watermark,D/ST,Lions D/ST,DET,97
 the-watermark,D/ST,Rams D/ST,LAR,88
 the-watermark,K,Chase McLaughlin,TB,141
 the-watermark,IR,A.J. Brown,NE,23.8
@@ -250,7 +248,7 @@ the-watermark,IR,Tyler Shough,NO,183.12
 vancouver-panties,QB,Baker Mayfield,TB,150.44
 vancouver-panties,QB,Geno Smith,NYJ,200.58
 vancouver-panties,QB,Malik Willis,MIA,122.56
-vancouver-panties,RB,Cam Skattebo,NYG,136.1
+vancouver-panties,RB,Cam Skattebo,NYG,140.4
 vancouver-panties,RB,Corey Kiner,NE,44.6
 vancouver-panties,RB,Kenny Gainwell,TB,79.8
 vancouver-panties,RB,Lan Larison,NE,17
